@@ -61,7 +61,7 @@ Gappa doesn't reach:
 
 Kani over-approximates `sin`/`cos`/`sqrt` (any value in $[-1, 1]$
 regardless of input), so it can't check accuracy -- that split with Gappa
-is deliberate. CI runs `cargo kani` on every push/PR.
+is deliberate. `cargo kani` runs locally before every release.
 
 ## Benchmarks
 
